@@ -1,0 +1,6 @@
+{
+  "name": "ClearSpy",
+  "description": "Spot the gaps before you build. Turn vague client project requests into quote-backed, structured project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
